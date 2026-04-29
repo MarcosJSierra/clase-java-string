@@ -1,5 +1,7 @@
 package org.kurokami;
 
+import org.kurokami.examples.StringExamples;
+
 /**
  * Hello world!
  *
@@ -9,16 +11,21 @@ public class App
     public static void main( String[] args )
     {
 
-        System.out.println("pruebas");
+        var stringExample = new StringExamples();
 
-        char prueba = '\u0000';
-        System.out.println(prueba);
-        // var opcion = 0; 
-        // while(opcion != 1000){
+        stringExample.createNewStrings();
 
+        System.out.println("\n-----------------------------------------------\n");
 
+        stringExample.createNewTextBlocks();
 
-        // }
+        System.out.println("\n-----------------------------------------------\n");
 
+        stringExample.exampleModifiyingStrings();
+
+        System.out.println("\n-----------------------------------------------\n");
+
+        stringExample.executeStringMemoryExample();
+        
     }
 }

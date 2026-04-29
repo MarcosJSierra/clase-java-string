@@ -1,0 +1,70 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< org.kurokami:pruebas-string >---------------------
+[INFO] Building pruebas-string 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.6.3:java (default-cli) @ pruebas-string ---
+Valor de la variable ejemplo1:  | Tipo de dato: java.lang.String
+Valor de la variable ejemplo2: Esto es un String de ejemplo | Tipo de dato: java.lang.String
+Valor de la variable ejemplo3: Esto es un String de ejemplo de nuevo | Tipo de dato: java.lang.String
+Valor de la variable ejemplo4: 45 | Tipo de dato: java.lang.String
+
+-----------------------------------------------
+
+Valor de la variable ejemplo1: 
+Linea 1
+Linea 2
+Linea 3 
+ Tipo de dato: java.lang.String
+
+Valor de la variable ejemplo2: 
+Linea 1
+Linea 2
+Linea3 
+ Tipo de dato: java.lang.String
+
+Valor de la variable ejemplo3: 
+    Linea 1
+    Linea 2
+    Linea 3
+ 
+ Tipo de dato: java.lang.String
+
+
+-----------------------------------------------
+
+Direccion String: 6192a58b  | Valor de cadena: Modificacion 1
+Direccion String: 23dc97d6  | Valor de cadena: Modificacion 1Modificacion 2
+Direccion String: 4430d695  | Valor de cadena: Modificacion 3
+=================
+Direccion StringBuilder: 440fc3a4  | Valor de cadena: Modificacion 1
+Direccion StringBuilder: 440fc3a4  | Valor de cadena: Modificacion 1Modificacion 2
+Direccion StringBuilder: 440fc3a4  | Valor de cadena: Modificacion 3
+
+-----------------------------------------------
+
+Direccion Literal1: 30c58853
+Direccion Literal2: 30c58853
+Comparacion Entre Literal 1 y Literal 2 : true
+=================
+Direccion Literal1: 30c58853
+Direccion Literal3: 26685d1c
+Comparacion Entre Literal 1 y Literal 3: false
+=================
+Direccion Literal1: 30c58853
+Direccion Variable1: bcd536c
+Comparacion Entre Literal 1 y Variable1:: false
+Comparacion Entre Contenido Literal 1 y Variable1: true
+=================
+Direccion Literal1: 30c58853
+Direccion Variable2: 30c58853
+Comparacion Entre Literal 1 y Variable2: true
+Comparacion Entre Contenido Literal 1 y Variable2: true
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.183 s
+[INFO] Finished at: 2026-04-29T00:40:22-06:00
+[INFO] ------------------------------------------------------------------------
