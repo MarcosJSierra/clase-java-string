@@ -1,6 +1,7 @@
 package org.kurokami;
 
 import org.kurokami.examples.StringExamples;
+import org.kurokami.examples.StringMethodsExamples;
 
 /**
  * Hello world!
@@ -12,6 +13,7 @@ public class App
     {
 
         var stringExample = new StringExamples();
+        var stringMethodsExamples = new StringMethodsExamples();
 
         stringExample.createNewStrings();
 
@@ -21,11 +23,22 @@ public class App
 
         System.out.println("\n-----------------------------------------------\n");
 
+        stringMethodsExamples.methodsExamples();
+
+        System.out.println("\n-----------------------------------------------\n");
+
+        stringExample.exampleModifiyingStrings();
+
+
+        System.out.println("\n-----------------------------------------------\n");
+
         stringExample.exampleModifiyingStrings();
 
         System.out.println("\n-----------------------------------------------\n");
 
         stringExample.executeStringMemoryExample();
+
+
         
     }
 }

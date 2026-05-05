@@ -19,12 +19,6 @@ Linea 2
 Linea 3 
  Tipo de dato: java.lang.String
 
-Valor de la variable ejemplo2: 
-Linea 1
-Linea 2
-Linea3 
- Tipo de dato: java.lang.String
-
 Valor de la variable ejemplo3: 
     Linea 1
     Linea 2
@@ -35,36 +29,111 @@ Valor de la variable ejemplo3:
 
 -----------------------------------------------
 
-Direccion String: 6192a58b  | Valor de cadena: Modificacion 1
-Direccion String: 23dc97d6  | Valor de cadena: Modificacion 1Modificacion 2
-Direccion String: 4430d695  | Valor de cadena: Modificacion 3
 =================
-Direccion StringBuilder: 440fc3a4  | Valor de cadena: Modificacion 1
-Direccion StringBuilder: 440fc3a4  | Valor de cadena: Modificacion 1Modificacion 2
-Direccion StringBuilder: 440fc3a4  | Valor de cadena: Modificacion 3
+Aqui vamos a estar probanto 	 tabulares, 
+ saltos de linea, insertart " o incluso agregar caracteres especiales como Θ, ܜ, ᣙ
+Estado String: esto es un ejemplo
+Estado String: esto es un ejemplo al que le agregamos
+Estado String: esto es un ejemplo al que le agregamos mas texto
+=================
+Resultado comparación: true
+Resultado comparación: false
+Resultado comparación: true
+Resultado comparación: false
+Hola Juan, has comprado 5 unidades de Manzana.
+Hola, Ana. Hoy es Lunes.
+Primero B, luego A, y de nuevo B
+=================
+Resultado validación con contains: true
+Pruebas con is Empty
+Texto1: true| Texto2: false| Texto3: false
+Pruebas con is Blank
+Texto1: true| Texto2: true| Texto3: false
+Pruebas con length
+Texto1: 0| Texto2: 1| Texto3: 18
+=================
+Carácter en posicion 3: o
+++++++++++++++
+Posicion de cadena 'ejemplo': 11
+Posicion de cadena 'e': 5
+Posicion de cadena 'xorg': -1
+++++++++++++++
+Posicion de cadena 'ejemplo'(lastIndexOf): 11
+Posicion de cadena 'e'(lastIndexOf): 13
+Posicion de cadena 'xorg'(lastIndexOf): -1
+=================
+Substring 1: tring algo largo para poder obtener una cadena
+Substring 2:  es u
+Substring 3: par
+=================
+Original: Esto es una string algo largo para poder obtener una String, de nuevo una string
+Resultado1: Esto es una cadena algo largo para poder obtener una String, de nuevo una cadena
+Resultado2: Esta es una cadena alga larga para pader abtener una String, de nueva una cadena
+Resultado3: Esta es un cadena alga larga para pader abtener un String, de nueva un cadena
++++++++++++++++++++++++++++++++++
+Original: Java22 es 100% mejor que Java11.
+Resultado replace all: Java** es ***% mejor que Java**.
+Resultado replaceFirst: Java*2 es 100% mejor que Java11.
+=================
+Original: Caso A: esto es un string
+Validador de startWith:true
+Validador de startWith con indice:true
+Validador de endwith string:true
+Validador de wndWith String:false
+=================
+Original:  Una cadena para formatear 
+ejemplo toUpperCase: UNA CADENA PARA FORMATEAR |
+ejemplo toLowerCase: una cadena para formatear |
+ejemplo trim: |Una cadena para formatear|
+ejemplo strip: |Una cadena para formatear|
+ejemplo stripLeading: |Una cadena para formatear |
+ejemplo stripTrailing: | Una cadena para formatear|
+Ejemplo1: Hola Mundo12  Esto siegue siendo una prueba
+Ejemplo1: Hola mundo final
+Ejemplo: 
 
 -----------------------------------------------
 
-Direccion Literal1: 30c58853
-Direccion Literal2: 30c58853
+Direccion String: 723fab08  | Valor de cadena: Modificacion 1
+Direccion String: 5aed149f  | Valor de cadena: Modificacion 1Modificacion 2
+Direccion String: 617df426  | Valor de cadena: Modificacion 3
+=================
+Direccion StringBuilder: 2b1cffb2  | Valor de cadena: Modificacion 1
+Direccion StringBuilder: 2b1cffb2  | Valor de cadena: Modificacion 1Modificacion 2
+Direccion StringBuilder: 2b1cffb2  | Valor de cadena: Modificacion 3
+
+-----------------------------------------------
+
+Direccion String: 723fab08  | Valor de cadena: Modificacion 1
+Direccion String: 24746632  | Valor de cadena: Modificacion 1Modificacion 2
+Direccion String: 617df426  | Valor de cadena: Modificacion 3
+=================
+Direccion StringBuilder: 168fd7cf  | Valor de cadena: Modificacion 1
+Direccion StringBuilder: 168fd7cf  | Valor de cadena: Modificacion 1Modificacion 2
+Direccion StringBuilder: 168fd7cf  | Valor de cadena: Modificacion 3
+
+-----------------------------------------------
+
+Direccion Literal1: 18ddcdfc
+Direccion Literal2: 18ddcdfc
 Comparacion Entre Literal 1 y Literal 2 : true
 =================
-Direccion Literal1: 30c58853
-Direccion Literal3: 26685d1c
+Direccion Literal1: 18ddcdfc
+Direccion Literal3: 5470503a
 Comparacion Entre Literal 1 y Literal 3: false
 =================
-Direccion Literal1: 30c58853
-Direccion Variable1: bcd536c
+Direccion Literal1: 18ddcdfc
+Direccion Variable1: 5332f970
 Comparacion Entre Literal 1 y Variable1:: false
 Comparacion Entre Contenido Literal 1 y Variable1: true
 =================
-Direccion Literal1: 30c58853
-Direccion Variable2: 30c58853
+Direccion Literal1: 18ddcdfc
+Direccion Variable2: 18ddcdfc
 Comparacion Entre Literal 1 y Variable2: true
 Comparacion Entre Contenido Literal 1 y Variable2: true
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.183 s
-[INFO] Finished at: 2026-04-29T00:40:22-06:00
+[INFO] Total time:  0.250 s
+[INFO] Finished at: 2026-05-04T15:50:16-06:00
 [INFO] ------------------------------------------------------------------------
